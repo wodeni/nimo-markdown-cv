@@ -40,11 +40,13 @@ _Carlisle, PA_
 
 ## Professional Experience
 
-### **Brilliant** `2024.11 - `
+### **Stealth** `2026.7 - `
+
+### **Brilliant** `2024.11 - 2026.6`
 
 _Senior Research Engineer_
 
-Taken my expertise in designing developing domain-specific languages and toolings for diagram authoring tools, I am working on Brilliant's authoring platform for interactive lessons in STEM topics.
+I worked on Brilliant's authoring platform for interactive lessons in STEM topics, designing and developing domain-specific languages and tooling for diagram authoring.
 
 ### **Apple** `2022.5 - 2022.9`
 
@@ -62,7 +64,7 @@ Worked with the [PROSE](https://www.microsoft.com/en-us/research/group/prose/) t
 ### [**Schema: Discovering Unknown Environments via Agentic Program Induction**](https://arxiv.org/abs/2609.39140)
 Guanning Zeng, Jiani Wang, Wenjie Ma, Shaofeng Yin, Chenyang Wang, Shichen Liu, Angjoo Kanazawa, **Wode Ni**, Xiuyu Li, Andrea Zanette, and Haiwen Feng.
 
-_arXiv preprint, 2026._
+_To appear in Proceedings of the International Conference on Learning Representations (ICLR'27)._
 
 [Paper](https://arxiv.org/abs/2609.39140) [Project Page](https://schema-harness.github.io/)
 

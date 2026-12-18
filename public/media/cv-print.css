@@ -373,7 +373,10 @@ li {
   h2 {
     page-break-after: avoid;
   }
-  h3 {
+  h3,
+  .pub-before-venue,
+  .publication-before-award,
+  h3 + p:has(> em:only-child) {
     page-break-after: avoid;
   }
   .pub-links {
